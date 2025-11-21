@@ -1,1 +1,6 @@
-Welcome to the unparty-app.github.io wiki!
+
+# SOON.
+
+###  `unparty`
+
+![STATUS](https://github.com/unparty-app/unparty-app.github.io/badge.svg).
